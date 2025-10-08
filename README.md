@@ -1,30 +1,32 @@
 <div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="200"/>
 </div>
 
 <div id="badges" align="center">
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME-HERE">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
 </div>
 
 <h1 align="center">
-  Hey there, I'm Gulsher Zaman
+  Hi there, I'm Gulsher Zaman
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
 </h1>
 
 <div align="center">
-  <h3>I'm a DevOps & Cloud Engineer specializing in building scalable, secure, and automated cloud infrastructure.</h3>
+  <h3>A DevOps & Cloud Engineer passionate about building the automated, scalable, and secure infrastructure that powers modern software.</h3>
 </div>
 
 ---
 
-### 📊 **My GitHub Stats**
+### 📊 **My GitHub Stats & Activity**
+**NOTE:** This stats card is dynamic and will update automatically. It may take a few hours to show data after the first commit.
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gulsherzaman&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Gulsher Zaman's GitHub Stats"/>
+  <!-- IMPORTANT: Replace `YOUR-GITHUB-USERNAME` with your actual GitHub username in both links -->
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gulsherzaman&layout=compact&theme=tokyonight&hide_border=true" alt="Gulsher Zaman's Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </div>
 
 ---
@@ -74,8 +76,12 @@
 
 ---
 
-### 🚀 **What I'm Currently Focusing On**
+### 📫 **Let's Connect!**
 
-*   Deepening my expertise in **Kubernetes Security** and **DevSecOps** practices.
-*   Exploring advanced **Cloud Cost Management** strategies (**FinOps**).
-*   Contributing to the open-source community.
+<p align="center">
+  Feel free to reach out to me for collaborations, or just a friendly chat about technology!
+  <br><br>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME-HERE">
+    <img src="https://img.shields.io/badge/LinkedIn-Gulsher_Zaman-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile"/>
+  </a>
+</p>
