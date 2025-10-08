@@ -1,10 +1,7 @@
 <div id="header" align="center">
-  <!-- 
-    IMPORTANT: Yahan neeche woh naya link paste karein jo aapne Step 3 mein copy kiya tha.
-  -->
-  <img src="PASTE-YOUR-NEW-ROUND-PHOTO-LINK-HERE" width="250"/>
-  
-  <br>
+    <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
+</div>
+
   
   <a href="https://www.linkedin.com/in/gulsher-zaman">
     <img src="https://img.shields.io/badge/Let's%20Connect%20on-LinkedIn-blue.svg?style=for-the-badge&logo=linkedin" alt="Let's Connect on LinkedIn"/>
@@ -24,7 +21,7 @@
 
 ---
 
-### 🛠️ **My Tech Stack & Tools**
+
 
 <p align="center">
   <strong>Cloud Platforms & Infrastructure:</strong><br>
