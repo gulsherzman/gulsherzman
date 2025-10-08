@@ -1,8 +1,8 @@
 <div id="header" align="center">
   <!-- 
-    NOTE: Yeh ek high-quality, professional GIF hai jo hamesha kaam karegi.
+    NOTE: Yeh aapki pasandida, high-quality GIF hai jo hamesha kaam karegi. 
   -->
-  <img src="https://media.giphy.com/media/IauL6m2uhgDbw9T3s6/giphy.gif" width="600"/>
+  <img src="https://media.giphy.com/media/scZzGscgA0gU0/giphy.gif" width="600"/>
   
   <br>
   
@@ -56,7 +56,7 @@
 
 <p align="center">
   <strong>Monitoring & Observability:</strong><br>
-  <img src="https.img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus"/>
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus"/>
   <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/>
   <img src="https://img.shields.io/badge/ELK_Stack-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="ELK Stack"/>
 </p>
