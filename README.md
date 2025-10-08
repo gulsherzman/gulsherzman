@@ -1,8 +1,8 @@
 <div id="header" align="center">
   <!-- 
-    IMPORTANT: Yahan neeche woh naya link paste karein jo aapne Step 3 mein copy kiya tha.
+    NOTE: Yeh ek permanent link hai jo hamesha kaam karega.
   -->
-  <img src="PASTE-YOUR-NEW-GIF-LINK-HERE" width="600"/>
+  <img src="https://i.imgur.com/80D4s0v.gif" width="600"/>
   
   <br>
   
