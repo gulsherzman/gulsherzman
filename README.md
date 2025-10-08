@@ -1,12 +1,17 @@
 <div id="header" align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="200"/>
-</div>
-
-<div id="badges" align="center">
+  <!-- 
+    NOTE: Yeh GIF bara hai aur ismein dashboards aur code nazar aa rahe hain, jo DevOps work ko represent karta hai. 
+  -->
+  <img src="https://media.giphy.com/media/scZzGscgA0gU0/giphy.gif" width="600"/>
+  
+  <br>
+  
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME-HERE">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+    <img src="https://img.shields.io/badge/Let's%20Connect%20on-LinkedIn-blue.svg?style=for-the-badge&logo=linkedin" alt="Let's Connect on LinkedIn"/>
   </a>
 </div>
+
+---
 
 <h1 align="center">
   Hi there, I'm Gulsher Zaman
@@ -15,18 +20,6 @@
 
 <div align="center">
   <h3>A DevOps & Cloud Engineer passionate about building the automated, scalable, and secure infrastructure that powers modern software.</h3>
-</div>
-
----
-
-### 📊 **My GitHub Stats & Activity**
-**NOTE:** This stats card is dynamic and will update automatically. It may take a few hours to show data after the first commit.
-
-<div align="center">
-  <!-- IMPORTANT: Replace `YOUR-GITHUB-USERNAME` with your actual GitHub username in both links -->
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </div>
 
 ---
@@ -76,12 +69,8 @@
 
 ---
 
-### 📫 **Let's Connect!**
+### 🚀 **What I'm Currently Focusing On**
 
-<p align="center">
-  Feel free to reach out to me for collaborations, or just a friendly chat about technology!
-  <br><br>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME-HERE">
-    <img src="https://img.shields.io/badge/LinkedIn-Gulsher_Zaman-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile"/>
-  </a>
-</p>
+*   Deepening my expertise in **Kubernetes Security** and **DevSecOps** practices.
+*   Exploring advanced **Cloud Cost Management** strategies (**FinOps**).
+*   Contributing to the open-source community.
