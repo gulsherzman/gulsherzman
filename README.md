@@ -1,73 +1,33 @@
-<div id="header" align="center">
-    <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-</div>
+# Gulsher Zaman
+**Founder @ CodeServing | Full-Stack & 3D Architect | WebGL, AI & AWS**
 
-  <div id="badges" align="center">
-  <a href="https://www.linkedin.com/in/gulsher-zaman">
-    <img src="https://img.shields.io/badge/Let's%20Connect%20on-LinkedIn-blue.svg?style=for-the-badge&logo=linkedin" alt="Let's Connect on LinkedIn"/>
-  </a>
-</div>
+I engineer high-performance digital ecosystems. My focus is on bridging the gap between heavy backend AI processing and zero-latency browser rendering. I don't just write syntax; I design the complete architecture required to scale production-ready systems.
 
 ---
 
-<h1 align="center">
-  Hi there, I'm Gulsher Zaman
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-</h1>
+### 🏗️ Current Focus & Engineering Work
+- **[CodeServing.com](https://codeserving.com):** Architecting and maintaining a marketplace of enterprise-grade, ready-made Web, Mobile, and 3D applications.
+- **Generative AI Workloads:** Engineering real-time text-to-image, text-to-speech, and voice cloning engines. Optimizing heavy backend tasks for zero-latency execution.
+- **Advanced 3D Web Rendering:** Pushing the limits of modern browsers by building pure client-side 3D environments using raw JavaScript, WebGL, and WebGPU.
 
-<div align="center">
-  <h3>A DevOps & Cloud Engineer passionate about building the automated, scalable, and secure infrastructure that powers modern software.</h3>
-</div>
+### ⚙️ Core Technology Stack
+**3D & Graphics Engine:**
+`WebGL` `WebGPU` `Three.js` `Canvas API` `Pure JavaScript Architecture`
 
----
+**Full-Stack & AI Infrastructure:**
+`Python` `Node.js` `Express` `React` `React Native` `MERN Stack`
 
-
-
-<p align="center">
-  <strong>Cloud Platforms & Infrastructure:</strong><br>
-  <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS"/>
-  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white" alt="Azure"/>
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="GCP"/>
-</p>
-
-<p align="center">
-  <strong>Containerization & Orchestration:</strong><br>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm"/>
-</p>
-
-<p align="center">
-  <strong>Infrastructure as Code (IaC):</strong><br>
-  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
-  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible"/>
-</p>
-
-<p align="center">
-  <strong>CI/CD, GitOps & Automation:</strong><br>
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins"/>
-  <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab CI"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="Argo CD"/>
-</p>
-
-<p align="center">
-  <strong>Monitoring & Observability:</strong><br>
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus"/>
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/>
-  <img src="https://img.shields.io/badge/ELK_Stack-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="ELK Stack"/>
-</p>
-
-<p align="center">
-  <strong>Scripting & Programming:</strong><br>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash"/>
-</p>
+**Database & Cloud Architecture:**
+`PostgreSQL` `Redis` `RESTful API Design` `JWT Security` `AWS Cloud`
 
 ---
 
-### 🚀 **What I'm Currently Focusing On**
+### 📈 Engineering Philosophy
+* **Performance First:** Focused on reducing server response times (achieved 40% reduction on heavy data loads for US SaaS clients) and ensuring snappy, responsive frontend dashboards.
+* **Language Agnostic:** Driven by core system logic and architecture rather than framework limitations.
+* **AI-Augmented Velocity:** Utilizing modern workflows to prototype, build, and ship complete digital products at a speed that traditionally requires an entire team.
 
-*   Deepening my expertise in **Kubernetes Security** and **DevSecOps** practices.
-*   Exploring advanced **Cloud Cost Management** strategies (**FinOps**).
-*   Contributing to the open-source community.
+### 🤝 Let's Connect
+Whether you need high-end custom development, complex 3D integration, or want to start with a robust ready-made platform:
+- **Platform:** [CodeServing.com](https://codeserving.com)
+- **Email:** codeserving.com (Contact)
